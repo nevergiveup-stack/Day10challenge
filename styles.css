@@ -314,6 +314,12 @@ main {
   margin-top: 8px;
 }
 
+.footer__credit {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
 @media (max-width: 640px) {
   .top-bar {
     flex-direction: column;
